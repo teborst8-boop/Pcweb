@@ -1,0 +1,13 @@
+﻿Feature,Details
+**Boot Sequence**,Animated loading screen with progress bar
+**Desktop**,Animated gradient background + floating particles
+**Top Bar**,"Live clock, Wi-Fi, battery indicators + menu"
+**Dock**,macOS-style with bouncy hover effects
+**6 Working Apps**,"Terminal, Files, Text Editor, Browser, Calculator, Settings"
+**Window Manager**,"Draggable, resizable, minimize/maximize/close"
+**Terminal**,"Real commands: `help`, `ls`, `neofetch`, `calc`, `reboot`"
+**Calculator**,Full arithmetic with operators
+**Browser**,iframe-based with URL navigation
+**Notifications**,Slide-in toast system
+**Context Menu**,Right-click desktop for quick actions
+**Keyboard Shortcuts**,"`Ctrl+T` (Terminal), `Ctrl+N` (Files)"
